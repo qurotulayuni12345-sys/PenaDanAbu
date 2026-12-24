@@ -18,7 +18,7 @@ static int cb_thread(SceSize n, void *p) {
 static u32 off = 0, *fb;
 #define WHITE 0xFFFFFFFF
 #define YELLOW 0xFF40E0FF
-void rect(int x, int y, int w, int h, u32 c) {
+void rect(int x, int y, int w, int h, unsigned c) {
   for (int j = y; j < y+h; j++) for (int i = x; i < x+w; i++)
     if (i >= 0 && i < 480 && j >= 0 && j < 272) fb[j*512 + i] = c;
 }

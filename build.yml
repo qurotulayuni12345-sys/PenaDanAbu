@@ -1,0 +1,19 @@
+name: Build EBOOT
+on: [push, workflow_dispatch]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: gcc -Wall test.c game.c -o test && ./test
+  build:
+    runs-on: ubuntu-latest
+    container: pspdev/pspdev:latest
+    steps:
+      - run: apk add --no-cache cmake make
+      - uses: actions/checkout@v4
+      - run: psp-cmake -S . -B build && cmake --build build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PenaDanAbu
+          path: build/EBOOT.PBP

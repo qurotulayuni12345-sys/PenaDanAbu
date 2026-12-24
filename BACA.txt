@@ -1,0 +1,9 @@
+PENA DAN ABU - tahap 1
+1. Buat repository baru di GitHub.
+2. Add file > Upload files: unggah semua file (kecuali folder .github), lalu Commit.
+3. Add file > Create new file, nama: .github/workflows/build.yml
+   Tempel isi build.yml, lalu Commit.
+4. Tab Actions > build yang berhasil > Artifacts > unduh PenaDanAbu.
+5. Ekstrak, taruh EBOOT.PBP di PSP/GAME/PenaDanAbu/ (folder PPSSPP).
+Kontrol: D-pad (atas/bawah = y, kiri/kanan = x), X, O, Segitiga, Start.
+Bab 1: 3 pertarungan. Simpan game lewat menu Persiapan.
